@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/27ThreeDCoordinateClass` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppThreeDCoordinateClass`](https://github.com/YuZhangWang/CppThreeDCoordinateClass) |
-| 配套博客 | [Three DCoordinate Class](https://yuzhang.wang/project-cpp-three-dcoordinate-class/) |
+| 配套博客 | [Three DCoordinate Class](https://yuzhang.wang/248-cpp-three-dcoordinate-class/) |
 
 ## 目录结构
 
@@ -137,7 +137,7 @@ public:
 
 ## 相关文章
 
-- 博客文章：[Three DCoordinate Class](https://yuzhang.wang/project-cpp-three-dcoordinate-class/)
+- 博客文章：[Three DCoordinate Class](https://yuzhang.wang/248-cpp-three-dcoordinate-class/)
 - GitHub 仓库：[CppThreeDCoordinateClass](https://github.com/YuZhangWang/CppThreeDCoordinateClass)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
